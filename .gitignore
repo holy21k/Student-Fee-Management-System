@@ -1,0 +1,12 @@
+bin/
+obj/
+node_modules/
+dist/
+.env
+*.local
+*.log
+test-results/
+edge-results/
+playwright-report/
+.tools/
+*.user
