@@ -1,0 +1,184 @@
+.login .intro h1 {
+  font-size: clamp(38px, 3.45vw, 60px);
+  max-width: 16ch;
+  text-wrap: balance;
+}
+input:user-invalid,
+select:user-invalid {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px #dc262633;
+}
+body {
+  font-family: Inter, Arial, sans-serif;
+}
+nav {
+  overflow: auto;
+  gap: 3px;
+}
+nav:not(.family) a {
+  padding: 9px 12px;
+}
+nav > small {
+  margin: 16px 10px 8px;
+}
+nav aside {
+  margin-top: auto;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+main {
+  min-width: 0;
+}
+article > button {
+  justify-self: start;
+}
+td button {
+  font-size: 12px;
+  padding: 7px 10px;
+}
+tbody tr {
+  cursor: default;
+}
+section > .filters:first-child {
+  margin-top: 0;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+input,
+select {
+  max-width: 100%;
+}
+dialog {
+  width: min(470px, 100vw);
+  margin: 0 0 0 auto;
+  padding: 0;
+  border: none;
+  height: 100dvh;
+  max-height: 100dvh;
+  max-width: 100%;
+  color: var(--ink);
+  background: var(--paper);
+}
+dialog::backdrop {
+  background: #0f172a72;
+}
+dialog form {
+  width: 100%;
+  max-height: none;
+  border: 0;
+  box-shadow: none;
+  gap: 20px;
+}
+dialog form > .row:first-child {
+  background: linear-gradient(120deg, #17215a, #38319c);
+  color: white;
+  border-radius: 12px;
+  padding: 18px;
+}
+dialog h2 {
+  font-size: 21px;
+}
+dialog p {
+  overflow-wrap: anywhere;
+}
+dialog select[multiple] {
+  height: 150px;
+}
+strong[role="alert"] {
+  color: #bb2929;
+  line-height: 1.5;
+}
+.dark strong[role="alert"] {
+  color: #ffacac;
+}
+.roles button {
+  font-size: 12px;
+  padding: 9px 4px;
+}
+.login .intro small {
+  color: white;
+}
+.family > a {
+  white-space: nowrap;
+}
+.family h2 small {
+  white-space: nowrap;
+}
+.family button {
+  white-space: nowrap;
+}
+section .scroll {
+  max-width: calc(100% + 42px);
+}
+.grade progress {
+  min-width: 32px;
+}
+.charts a {
+  text-transform: capitalize;
+}
+@media (max-width: 800px) {
+  nav {
+    flex: none;
+  }
+  nav a {
+    flex-shrink: 0;
+  }
+  header {
+    position: static;
+  }
+  .roles button {
+    font-size: 11px;
+  }
+  article > .filters {
+    align-items: end;
+  }
+  section {
+    padding: 14px;
+  }
+  .scroll {
+    margin: 14px -14px 0;
+  }
+  td,
+  th {
+    padding: 12px;
+  }
+  .cards h2 {
+    overflow-wrap: anywhere;
+  }
+  .login form {
+    padding: 16px;
+  }
+  .family h2 {
+    display: none;
+  }
+  .filters input {
+    max-width: 100%;
+  }
+}
+progress {
+  appearance: none;
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--soft);
+}
+progress::-webkit-progress-bar {
+  background: var(--soft);
+}
+progress::-webkit-progress-value {
+  background: #14b8a6;
+}
+progress::-moz-progress-bar {
+  background: #14b8a6;
+}
+.grade:not(:first-of-type) progress::-webkit-progress-value {
+  background: #8796e8;
+}
+.grade:not(:first-of-type) progress::-moz-progress-bar {
+  background: #8796e8;
+}
