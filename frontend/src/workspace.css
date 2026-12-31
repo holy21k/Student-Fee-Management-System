@@ -15,7 +15,7 @@ nav {
   overflow: auto;
   gap: 3px;
 }
-nav:not(.family) a {
+nav a {
   padding: 9px 12px;
 }
 nav > small {
@@ -103,14 +103,30 @@ strong[role="alert"] {
 .login .intro small {
   color: white;
 }
-.family > a {
-  white-space: nowrap;
-}
-.family h2 small {
-  white-space: nowrap;
-}
-.family button {
-  white-space: nowrap;
+@media (min-width: 801px) {
+  nav.family {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 232px;
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 19px 14px;
+    white-space: normal;
+  }
+  nav.family h2 {
+    margin-right: 0;
+  }
+  .family > small,
+  .family aside {
+    display: block;
+  }
+  .family + main {
+    margin-left: 232px;
+  }
+  .family + main article {
+    max-width: 1450px;
+  }
 }
 section .scroll {
   max-width: calc(100% + 42px);
@@ -152,9 +168,6 @@ section .scroll {
   }
   .login form {
     padding: 16px;
-  }
-  .family h2 {
-    display: none;
   }
   .filters input {
     max-width: 100%;
