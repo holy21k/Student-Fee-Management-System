@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/SFMS.API/SFMS.API.csproj" />
+    <Project Path="backend/SFMS.Application/SFMS.Application.csproj" />
+    <Project Path="backend/SFMS.Domain/SFMS.Domain.csproj" />
+    <Project Path="backend/SFMS.Infrastructure/SFMS.Infrastructure.csproj" />
+    <Project Path="backend/SFMS.Tests/SFMS.Tests.csproj" />
+  </Folder>
+</Solution>
